@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slack Clone</title>
+
+    <link rel="stylesheet" href="slackclone1.css">
+
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="workspace-bar">
+        <div class="ws-icon"><span class="material-icons">add</span></div>
+        <div class="ws-icon" style="background: #e01e5a;"><b>D</b></div>
+        <div class="ws-icon" style="background: #2eb67d;"><b>P</b></div>
+    </div>
+
+    <div class="sidebar">
+        <div class="sidebar-header">
+            Dev Workspace <span class="material-icons">expand_more</span>
+        </div>
+
+        <div class="sidebar-menu">
+            <div class="menu-item"><span class="material-icons">comment</span> Threads</div>
+            <div class="menu-item"><span class="material-icons">alternate_email</span> Mentions</div>
+
+            <br>
+
+            <div class="menu-item"><b>#</b> general</div>
+            <div class="menu-item active"><b>#</b> project-clones</div>
+            <div class="menu-item"><b>#</b> random</div>
+
+            <br>
+
+            <div class="menu-item">
+                <span class="material-icons">add</span> Add Channels
+            </div>
+        </div>
+    </div>
+
+    <div class="main-chat">
+        <div class="chat-header">
+            <div>
+                <strong># project-clones</strong>
+                <span class="material-icons" style="font-size:14px;">star_border</span>
+            </div>
+            <span class="material-icons">info</span>
+        </div>
+
+        <div class="messages">
+
+            <div class="message">
+                <div class="user-pfp" style="background:#36c5f0;"></div>
+
+                <div class="msg-content">
+                    <b>Alex Rivera</b>
+                    <span>10:30 AM</span>
+
+                    <div class="msg-text">
+                        Hey team, I just pushed the Gmail clone code. Moving on to Slack now!
+                    </div>
+                </div>
+            </div>
+
+            <div class="message">
+                <div class="user-pfp" style="background:#ecb22e;"></div>
+
+                <div class="msg-content">
+                    <b>Jordan Smith</b>
+                    <span>10:32 AM</span>
+
+                    <div class="msg-text">
+                        Awesome work! The flexbox layout looks super clean on GitHub Pages.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="input-container">
+            <div class="chat-input" contenteditable="true">
+                Send a message to #project-clones
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Lato', sans-serif;
+}
+
+body {
+display: flex;
+height: 100vh;
+background-color: #3F0E40;
+color: white;
+overflow: hidden;
+}
+
+/* Workspace Bar */
+
+.workspace-bar {
+width: 65px;
+background-color: #350d36;
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-top: 15px;
+gap: 15px;
+border-right: 1px solid #563456;
+}
+
+.ws-icon {
+width: 40px;
+height: 40px;
+background: #616061;
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+cursor: pointer;
+border: 2px solid transparent;
+}
+
+.ws-icon:hover {
+border-color: white;
+}
+
+/* Sidebar */
+
+.sidebar {
+width: 260px;
+background-color: #3F0E40;
+display: flex;
+flex-direction: column;
+}
+
+.sidebar-header {
+padding: 15px;
+border-bottom: 1px solid #563456;
+font-weight: bold;
+font-size: 18px;
+display: flex;
+justify-content: space-between;
+}
+
+.sidebar-menu {
+flex: 1;
+overflow-y: auto;
+padding: 10px 0;
+}
+
+.menu-item {
+padding: 5px 20px;
+cursor: pointer;
+color: #bcabbc;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+
+.menu-item:hover {
+background: #350d36;
+color: white;
+}
+
+.menu-item.active {
+background: #1164A3;
+color: white;
+}
+
+/* Main Chat */
+
+.main-chat {
+flex: 1;
+background: white;
+color: black;
+display: flex;
+flex-direction: column;
+}
+
+.chat-header {
+padding: 15px 20px;
+border-bottom: 1px solid #ddd;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.messages {
+flex: 1;
+overflow-y: scroll;
+padding: 20px;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+/* Messages */
+
+.message {
+display: flex;
+gap: 12px;
+}
+
+.user-pfp {
+width: 36px;
+height: 36px;
+border-radius: 4px;
+background: #eee;
+}
+
+.msg-content b {
+font-size: 15px;
+margin-right: 8px;
+}
+
+.msg-content span {
+font-size: 12px;
+color: #616061;
+}
+
+.msg-text {
+margin-top: 4px;
+font-size: 15px;
+line-height: 1.4;
+}
+
+/* Input */
+
+.input-container {
+padding: 20px;
+}
+
+.chat-input {
+border: 1px solid #8d8d8e;
+border-radius: 8px;
+padding: 10px;
+min-height: 80px;
+width: 100%;
+}
